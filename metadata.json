@@ -1,0 +1,6 @@
+{
+  "name": "GameDex",
+  "description": "Catálogo personal de videojuegos para organizar tu biblioteca y registrar el progreso de cada juego.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
